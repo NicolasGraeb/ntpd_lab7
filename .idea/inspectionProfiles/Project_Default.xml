@@ -1,0 +1,84 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="annotated-types" />
+          <option value="anyio" />
+          <option value="bcrypt" />
+          <option value="certifi" />
+          <option value="charset-normalizer" />
+          <option value="click" />
+          <option value="colorama" />
+          <option value="dnspython" />
+          <option value="ecdsa" />
+          <option value="email_validator" />
+          <option value="et_xmlfile" />
+          <option value="fastapi" />
+          <option value="fastapi-cli" />
+          <option value="greenlet" />
+          <option value="h11" />
+          <option value="httpcore" />
+          <option value="httptools" />
+          <option value="httpx" />
+          <option value="idna" />
+          <option value="itsdangerous" />
+          <option value="Jinja2" />
+          <option value="markdown-it-py" />
+          <option value="MarkupSafe" />
+          <option value="mdurl" />
+          <option value="numpy" />
+          <option value="openpyxl" />
+          <option value="orjson" />
+          <option value="pandas" />
+          <option value="passlib" />
+          <option value="pillow" />
+          <option value="psycopg2-binary" />
+          <option value="pyasn1" />
+          <option value="pydantic" />
+          <option value="pydantic-extra-types" />
+          <option value="pydantic-settings" />
+          <option value="pydantic_core" />
+          <option value="Pygments" />
+          <option value="pyodbc" />
+          <option value="python-dateutil" />
+          <option value="python-dotenv" />
+          <option value="python-jose" />
+          <option value="python-multipart" />
+          <option value="pytz" />
+          <option value="PyYAML" />
+          <option value="requests" />
+          <option value="rich" />
+          <option value="rich-toolkit" />
+          <option value="rsa" />
+          <option value="shellingham" />
+          <option value="six" />
+          <option value="sniffio" />
+          <option value="SQLAlchemy" />
+          <option value="sqlmodel" />
+          <option value="starlette" />
+          <option value="typer" />
+          <option value="typing-inspection" />
+          <option value="typing_extensions" />
+          <option value="tzdata" />
+          <option value="ujson" />
+          <option value="urllib3" />
+          <option value="uuid" />
+          <option value="uvicorn" />
+          <option value="gunicorn" />
+          <option value="watchfiles" />
+          <option value="websockets" />
+          <option value="zpl" />
+          <option value="reportlab" />
+          <option value="llama-index" />
+          <option value="llama-index-vector-stores-chroma" />
+          <option value="llama-index-embeddings-ollama" />
+          <option value="llama-index-llms-ollama" />
+          <option value="chromadb" />
+          <option value="pymupdf" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
