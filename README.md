@@ -1,5 +1,5 @@
 # Lab 7 - Monitorowanie modelu (Evidently AI)
-
+Link do repozytorium: https://github.com/NicolasGraeb/ntpd_lab7.git
 W tym cwiczeniu pokazalem, jak monitoruje model po wdrozeniu i jak wykrywam dryf danych oraz spadek jakosci predykcji.
 
 ## Co zrobilem
